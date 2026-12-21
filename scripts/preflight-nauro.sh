@@ -49,7 +49,7 @@ cat <<'EOF'
 
     uv tool install nauro
 
-(`uv` fetches its own Python; or use `pipx install nauro` if Python 3.10+ is already set up.)
+(`uv` fetches its own Python; or use `pipx install nauro` if Python 3.11+ is already set up.)
 
 After installing, restart Claude Code (or run /reload-plugins). Docs: https://nauro.ai
 EOF

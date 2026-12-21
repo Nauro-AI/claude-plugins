@@ -19,7 +19,7 @@ The plugin declares the Nauro MCP server (`nauro serve --stdio`), which runs the
 uv tool install nauro
 ```
 
-(or `pipx install nauro` if you already have Python 3.10+). If `nauro` is not on
+(or `pipx install nauro` if you already have Python 3.11+). If `nauro` is not on
 your PATH when you enable the plugin, the MCP server will fail to connect until
 the binary is installed and the session is restarted.
 

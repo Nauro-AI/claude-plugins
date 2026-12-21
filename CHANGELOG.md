@@ -8,6 +8,13 @@ gate: `version-sync`), so version numbers here mirror CLI releases.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [Unreleased]
+
+### Fixed
+
+- Corrected the Python prerequisite for current pipx from 3.10+ to 3.11+
+  in the README and the missing-CLI preflight message.
+
 ## [1.23.5]
 
 ### Changed
