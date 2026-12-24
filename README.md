@@ -21,8 +21,8 @@ uv tool install nauro
 
 (or `pipx install nauro` if you already have Python 3.11+).
 
-If the install output shows `nauro==1.23.5`, uv picked Python 3.10. Run
-`uv tool install --python 3.11 nauro` to get the current version.
+If uv picks Python 3.10, the install output shows `nauro==1.23.5`.
+Run `uv tool install --python 3.11 nauro` to get the current version.
 
 If `nauro` is not on your PATH when you enable the plugin, the MCP server will
 fail to connect until the binary is installed and the session is restarted.

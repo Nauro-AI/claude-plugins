@@ -49,8 +49,8 @@ cat <<'EOF'
 
     uv tool install nauro
 
-If the install output shows `nauro==1.23.5`, uv picked Python 3.10. Run
-`uv tool install --python 3.11 nauro` to get the current version.
+If uv picks Python 3.10, the install output shows `nauro==1.23.5`.
+Run `uv tool install --python 3.11 nauro` to get the current version.
 Or use `pipx install nauro` if Python 3.11+ is already set up.
 
 After installing, restart Claude Code (or run /reload-plugins). Docs: https://nauro.ai
