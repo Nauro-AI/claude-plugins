@@ -8,7 +8,15 @@ gate: `version-sync`), so version numbers here mirror CLI releases.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
-## [Unreleased]
+## [1.24.0]
+
+### Changed
+
+- Pinned `plugin.json` to `nauro` 1.24.0 in lockstep with the CLI. The five
+  bundled agents byte-match the 1.24.0 render, so no agent change was needed.
+- The `nauro` CLI itself now needs Python 3.11 or newer.
+- Added `qa-check`, new in the 1.24.0 CLI, to the README's list of opt-in skills
+  that `nauro adopt --with-skills` installs. The plugin itself bundles no skills.
 
 ### Fixed
 

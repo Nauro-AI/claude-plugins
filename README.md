@@ -62,8 +62,8 @@ Or persist it in your settings (`~/.claude/settings.json`, or a project
   `nauro adopt` instead.
 
 Skills are installed by the CLI, not the plugin: `nauro-adopt` (always) plus the
-opt-in `nauro-ship-task`, `nauro-context`, `nauro-loop`, and `nauro-interview`
-(via `nauro adopt --with-skills`).
+opt-in `nauro-ship-task`, `nauro-context`, `nauro-loop`, `nauro-interview`, and
+`qa-check` (via `nauro adopt --with-skills`).
 
 Install the plugin **or** run `nauro setup all --with-subagents`, not both: the
 bundled agents are byte-identical either way, but having both makes the active
