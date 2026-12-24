@@ -8,6 +8,15 @@ gate: `version-sync`), so version numbers here mirror CLI releases.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [Unreleased]
+
+### Fixed
+
+- The README and the missing-CLI preflight message now say that uv installs the
+  older nauro 1.23.5 when it picks Python 3.10, and that
+  `uv tool install --python 3.11 nauro` gets the current version. The message no
+  longer says that uv always fetches its own Python.
+
 ## [1.24.0]
 
 ### Changed
