@@ -70,10 +70,10 @@ opt-in `nauro-ship-task`, `nauro-context`, `nauro-loop`, `nauro-interview`, and
 
 Install the plugin **or** run `nauro setup all --with-subagents`, not both: the
 bundled agents are byte-identical either way, but having both makes the active
-source ambiguous. The same applies to `nauro setup --with-hooks`: the plugin
-already wires the advisory prompt hook, so adding it via setup as well surfaces
-each related decision twice. For full control of agent and hook configuration,
-use the CLI.
+source ambiguous. The same applies to `nauro setup claude-code --with-hooks`: the
+plugin already wires the advisory prompt hook, so adding it via setup as well
+runs the hook twice per prompt and can surface the same decision twice. For full
+control of agent and hook configuration, use the CLI.
 
 ## Example prompts
 
