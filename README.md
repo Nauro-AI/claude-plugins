@@ -19,9 +19,13 @@ The plugin declares the Nauro MCP server (`nauro serve --stdio`), which runs the
 uv tool install nauro
 ```
 
-(or `pipx install nauro` if you already have Python 3.11+). If `nauro` is not on
-your PATH when you enable the plugin, the MCP server will fail to connect until
-the binary is installed and the session is restarted.
+(or `pipx install nauro` if you already have Python 3.11+).
+
+If uv picks Python 3.10, the install output shows `nauro==1.23.5`.
+Run `uv tool install --python 3.11 nauro` to get the current version.
+
+If `nauro` is not on your PATH when you enable the plugin, the MCP server will
+fail to connect until the binary is installed and the session is restarted.
 
 ## Install
 
@@ -67,10 +71,10 @@ opt-in `nauro-ship-task`, `nauro-context`, `nauro-loop`, `nauro-interview`, and
 
 Install the plugin **or** run `nauro setup all --with-subagents`, not both: the
 bundled agents are byte-identical either way, but having both makes the active
-source ambiguous. The same applies to `nauro setup --with-hooks`: the plugin
-already wires the advisory prompt hook, so adding it via setup as well surfaces
-each related decision twice. For full control of agent and hook configuration,
-use the CLI.
+source ambiguous. The same applies to `nauro setup claude-code --with-hooks`: the
+plugin already wires the advisory prompt hook, so adding it via setup as well
+runs the hook twice per prompt and can surface the same decision twice. For full
+control of agent and hook configuration, use the CLI.
 
 ## Example prompts
 

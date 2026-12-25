@@ -8,6 +8,18 @@ gate: `version-sync`), so version numbers here mirror CLI releases.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [Unreleased]
+
+### Fixed
+
+- The README and the missing-CLI preflight message now say that uv installs the
+  older nauro 1.23.5 when it picks Python 3.10, and that
+  `uv tool install --python 3.11 nauro` gets the current version. The message no
+  longer says that uv always fetches its own Python.
+- Corrected the hook command in the README to
+  `nauro setup claude-code --with-hooks`. Using it together with the plugin can
+  surface the same decision twice, but does not always do so.
+
 ## [1.24.0]
 
 ### Changed
